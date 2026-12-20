@@ -1,0 +1,13 @@
+# PC-13055 research log
+
+2026-12-20 UTC. Checked the all-state tracker and accepted contributions by number. No PC-13055 submission was found. I read the registration, the phase transition and prominence papers and the LISA inflation and string template papers. The broken power law shared by the collision model and the inflation search makes an origin claim prior-sensitive. I decided to include an exactly overlapping component, marginalize linear noise and foreground uncertainty, and distinguish evidence against a foreground-only null from the weakest comparison against all competitors.
+
+I checked the A, E and T single-link noise transfer against the LISA Data Challenge implementation. The printed phase-transition Appendix A includes geometry factors on the noise. I use the LDC channel noise and the paper's approximate signal responses in the reference calculation, and retain the printed geometry-factor convention as a sensitivity check.
+
+The preceding paragraph describes my initial design. In the final calculation I replaced the approximate signal response. My first frequency spline used transposed axes. After correcting the axes, the first approximate-response sweep gave 111 detections and 22 identifications at coarse resolution, changing to 103 and 21 at higher resolution. The artifact was most evident around the high-frequency T nulls. The smooth approximation fails to reproduce their common signal and noise zero. I discarded those sweeps.
+
+I wrote response.py to evaluate the one-way transfer on the sky, form cyclic Michelsons and divide out the T null on both sides before taking a ratio. With this change the two grid densities give exactly the same 103 detection and 21 reference identification decisions. A 32- versus 52-node polar integration check includes exact response nulls. The relative difference is below 2e-11 for the tested frequencies.
+
+I ran all five configurations of lisa.py, optimized a library of confusable broken power laws for the noiseless base design and reran stress.py using that fixed library. Seven four-year points survived, six at three years. Computation of the projected metric was checked against an explicit covariance inverse. A fast midpoint rule missed a very strict synthetic quadrature target by 4.75e-5 in log evidence for width 0.005. I retained that measurement, added a Gauss integration check at the strict tolerance and compared decisions for 53 actual points. No classifications changed. See validation.txt and tables/quadrature.csv.
+
+I ran Lean 4.35.0 on Evidence.lean. The five algebraic lemmas verified with standard axioms. The numerical likelihood and response still require expert evaluation. All commands are listed in README.md.

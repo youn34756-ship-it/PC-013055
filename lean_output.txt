@@ -1,0 +1,5 @@
+'Evidence.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Evidence.component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Evidence.shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Evidence.critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Evidence.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]

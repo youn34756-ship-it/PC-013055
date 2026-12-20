@@ -1,0 +1,36 @@
+Sky quadrature 32 vs 52, maximum relative difference 1.4385270752370616e-11
+18 amplitude integrals validated by direct quadrature.
+Full A,E,T covariance agrees with the four-direction reduction.
+Shared waveform and six harmonic sum tests passed.
+Gaussian width, Gauss and midpoint log errors 0.1 -8.881784197001252e-16 0.0
+Gaussian width, Gauss and midpoint log errors 0.005 8.881784197001252e-16 4.751623917531589e-05
+Gaussian width, Gauss and midpoint log errors 0.0002 -1.7763568394002505e-15 0.0
+Frequency integral passed narrow synthetic peak controls.
+base detected, identified (103, 21)
+fine detected, identified (103, 21)
+three_year detected, identified (99, 19)
+geometry detected, identified (181, 61)
+wide detected, identified (103, 20)
+All five reference variants, intersection 19
+max log BF change 0.014469227113295346 classification changes []
+nearest fine margin 0.12009007362096646
+stress_max log BF change 0.021521453130844748 classification changes []
+stress_nearest fine margin 0.9159875942625799
+Additional competitors, surviving fine IDs [99, 103, 107, 147, 151, 155, 159]
+Expanded base 7
+Expanded fine 7
+Expanded three_year 6
+Expanded wide 7
+Expanded geometry 35
+Expanded intersection [99, 103, 107, 147, 151, 155]
+
+Sky quadrature 32 vs 52, maximum relative difference 1.4385270752370616e-11
+18 amplitude integrals validated by direct quadrature.
+Full A,E,T covariance agrees with the four-direction reduction.
+Shared waveform and six harmonic sum tests passed.
+Gaussian width, Gauss and midpoint log errors 0.1 -8.881784197001252e-16 0.0
+Gaussian width, Gauss and midpoint log errors 0.005 8.881784197001252e-16 4.751623917531589e-05
+Gaussian width, Gauss and midpoint log errors 0.0002 -1.7763568394002505e-15 0.0
+Frequency integral passed narrow synthetic peak controls.
+Gauss re-integration for 53 points, max reference and expanded log errors 0.0009299898773633686 0.00023975272051757202
+surviving point IDs [99, 103, 107, 147, 151, 155, 159]
